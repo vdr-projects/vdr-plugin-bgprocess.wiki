@@ -11,21 +11,21 @@ Mit dem Plugin ist es möglich, via SVDRP eine Statusanzeige an das OSD zu sende
 Syntax wie folgt.
 
 <pre>
-<NAME> <STARTTIME> <PROZENTZAHL> <BESCHREIBUNG>
+&lt;NAME&gt; &lt;STARTTIME&gt; &lt;PROZENTZAHL&gt; &lt;BESCHREIBUNG&gt;
 </pre>
 
-* '''NAME''' = Anzeige im [[OSD]] (links)
-* '''STARTTIME''' = Identifier, für jeden weiteren Aufruf
-* '''PROZENTZAHL''' = Wert für den Statusbalken
-* '''BESCHREIBUNG''' = Anzeige im [[OSD]] (rechts)
+* **NAME** = Anzeige im OSD (links)
+* **STARTTIME** = Identifier, für jeden weiteren Aufruf
+* **PROZENTZAHL** = Wert für den Statusbalken
+* **BESCHREIBUNG** = Anzeige im OSD (rechts)
 
 Einfaches Beispiel:
 
 <pre>
-shell> TIMESTAMP=$(date +%s)
-shell> svdrpsend.pl plug bgprocess process test $TIMESTAMP 1 test
-shell> svdrpsend.pl plug bgprocess process test $TIMESTAMP 10 test
-shell> svdrpsend.pl plug bgprocess process test $TIMESTAMP 101 test
+shell&gt; TIMESTAMP=$(date +%s)
+shell&gt; svdrpsend plug bgprocess process test $TIMESTAMP 1 test
+shell&gt; svdrpsend plug bgprocess process test $TIMESTAMP 10 test
+shell&gt; svdrpsend plug bgprocess process test $TIMESTAMP 101 test
 </pre>
 
 Letzte Zeile beendet den entsprechenden Status.
